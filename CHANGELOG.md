@@ -5,6 +5,20 @@ All notable changes to this project are documented here. The format follows
 (pre-1.0: minor-looking features ship under `v0.0.x` patch tags). Releases
 before v0.0.31 were tag-only; this file starts at v0.0.31.
 
+## [v0.0.34] - 2026-11-29
+
+This release moves demokit onto newer versions of its panyam dependencies. demokit's own code has not changed since v0.0.33. The only commit since then refreshes `go.work.sum` for the workspace.
+
+### Dependencies
+
+- github.com/panyam/servicekit goes from v0.2.0 to v0.2.7.
+- github.com/panyam/templar goes from v0.1.0 to v0.1.4.
+- github.com/panyam/gocurrent goes from v0.1.1 to v0.1.4.
+- github.com/panyam/goutils goes from v0.1.13 to v0.1.16. It is an indirect dependency.
+- `go.work.sum` gains checksums for the updated module graph (8dd38fd).
+
+Full notes: [docs/releases/v0.0.34.md](docs/releases/v0.0.34.md)
+
 ## v0.0.33 - 2026-10-24
 
 Dependency bump to servicekit v0.2.0. No demokit API changes. Full notes:
