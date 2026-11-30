@@ -5,12 +5,12 @@ go 1.26.2
 require (
 	charm.land/lipgloss/v2 v2.0.3
 	github.com/charmbracelet/x/term v0.2.2
-	github.com/gorilla/websocket v1.5.3
+	github.com/gorilla/websocket v1.5.4-0.20240701034025-d67f41855da4
 	github.com/muesli/cancelreader v0.2.2
 	github.com/panyam/demokit/notebook v0.0.28
-	github.com/panyam/gocurrent v0.1.1
-	github.com/panyam/servicekit v0.2.0
-	github.com/panyam/templar v0.1.0
+	github.com/panyam/gocurrent v0.1.4
+	github.com/panyam/servicekit v0.2.7
+	github.com/panyam/templar v0.1.4
 	github.com/yuin/goldmark v1.8.2
 	gopkg.in/yaml.v3 v3.0.1
 )
@@ -36,11 +36,12 @@ require (
 	github.com/mattn/go-runewidth v0.0.23 // indirect
 	github.com/muesli/ansi v0.0.0-20230316100256-276c6243b2f6 // indirect
 	github.com/muesli/termenv v0.16.0 // indirect
-	github.com/panyam/goutils v0.1.13 // indirect
+	github.com/panyam/goutils v0.1.16 // indirect
 	github.com/rivo/uniseg v0.4.7 // indirect
 	github.com/xo/terminfo v0.0.0-20220910002029-abceb7e1c41e // indirect
-	golang.org/x/sync v0.22.0 // indirect
-	golang.org/x/sys v0.47.0 // indirect
-	golang.org/x/text v0.41.0 // indirect
+	golang.org/x/net v0.61.0 // indirect
+	golang.org/x/sync v0.24.0 // indirect
+	golang.org/x/sys v0.49.0 // indirect
+	golang.org/x/text v0.43.0 // indirect
 	golang.org/x/time v0.15.0 // indirect
 )
