@@ -5,6 +5,18 @@ All notable changes to this project are documented here. The format follows
 (pre-1.0: minor-looking features ship under `v0.0.x` patch tags). Releases
 before v0.0.31 were tag-only; this file starts at v0.0.31.
 
+## [v0.0.35] - 2026-12-06
+
+This release only moves dependencies.
+
+### Dependencies
+
+- github.com/panyam/goutils v0.1.16 -> v0.1.17
+- github.com/panyam/servicekit v0.2.7 -> v0.2.9
+- github.com/panyam/templar v0.1.4 -> v0.1.5
+
+Full notes: [docs/releases/v0.0.35.md](docs/releases/v0.0.35.md)
+
 ## [v0.0.34] - 2026-11-29
 
 This release moves demokit onto newer versions of its panyam dependencies. demokit's own code has not changed since v0.0.33. The only commit since then refreshes `go.work.sum` for the workspace.
