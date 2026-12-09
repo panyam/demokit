@@ -8,9 +8,9 @@ require (
 	github.com/gorilla/websocket v1.5.4-0.20240701034025-d67f41855da4
 	github.com/muesli/cancelreader v0.2.2
 	github.com/panyam/demokit/notebook v0.0.28
-	github.com/panyam/gocurrent v0.1.4
-	github.com/panyam/servicekit v0.2.9
-	github.com/panyam/templar v0.1.5
+	github.com/panyam/gocurrent v0.1.5
+	github.com/panyam/servicekit v0.2.10
+	github.com/panyam/templar v0.1.7
 	github.com/yuin/goldmark v1.8.2
 	gopkg.in/yaml.v3 v3.0.1
 )
